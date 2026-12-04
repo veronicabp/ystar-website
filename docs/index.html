@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Real-time estimates of the expected long-term housing yield from UK lease extensions.">
+  <title>The Long Term Housing Yield</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner"><a href="./">The Long Term Housing Yield</a></div>
+  </header>
+  <main id="main">
+    <div class="hero"><h1>The Long Term Housing Yield</h1></div>
+    <section class="section intro" aria-labelledby="definition-title">
+      <h2 id="definition-title">What is the long term housing yield?</h2>
+      <p>The long-term housing yield, <i>y</i><sup>*</sup>, measures the rent-to-price ratio that markets expect to prevail in the distant future, after shorter-run economic shocks have dissipated.</p>
+      <div class="equation" role="math" aria-label="y star at time t equals the limit as u approaches infinity of the expectation at time t of rents over prices at time t plus u">
+        <i>y</i><sub>t</sub><sup>*</sup> = <span class="limit">lim<small><i>u</i> → ∞</small></span>
+        <i>E</i><sub>t</sub><span class="bracket">[</span><span class="fraction"><span><i>R</i><sub>t+u</sub></span><span><i>P</i><sub>t+u</sub></span></span><span class="bracket">]</span>
+      </div>
+      <p>It reflects expectations about long-run safe returns, housing risk premia and rental growth.</p>
+    </section>
+    <section class="section" aria-labelledby="estimates-title">
+      <h2 id="estimates-title">Real time estimates of the long term housing yield:</h2>
+      <div class="estimate-grid">
+        <div>
+          <figure>
+            <img src="assets/images/housing_yield.png" alt="Time series of the expected long-term housing yield">
+            <figcaption>Land Registry registrations generally follow the underlying price agreements by four to five months. Consequently, the latest estimates capture expectations from several months earlier.</figcaption>
+          </figure>
+        </div>
+        <aside class="latest" aria-label="Latest monthly estimates">
+          <div class="current-estimate">October 2026: 2.74% <span class="standard-error">(0.47)</span></div>
+          <ul class="history">
+<li>September 2026: 2.78% (0.21)</li>
+<li>August 2026: 2.65% (0.17)</li>
+<li>July 2026: 2.48% (0.14)</li>
+<li>June 2026: 2.70% (0.14)</li>
+</ul>
+          <p class="small-note">Standard errors appear in parentheses when available. All values are in percentage points (yield levels in percent).</p>
+        </aside>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Comparison with the UK 10-year, 15-year real forward rate</h2>
+      <figure class="comparison-figure">
+        <img src="assets/images/forward_rate.png" alt="Comparison of the long-term housing yield and the UK 10-year, 15-year real forward rate">
+        <figcaption><strong>Note:</strong> New registrations can change previously reported estimates. Recent months tend to have fewer observations and less precise estimates. The forward rate uses <a href="https://www.bankofengland.co.uk/statistics/yield-curves">Bank of England month-end gilt yields</a>.</figcaption>
+      </figure>
+    </section>
+    <section class="section" aria-labelledby="method-title">
+      <h2 id="method-title">Methodology:</h2>
+      <p>Our approach uses UK residential lease extensions as natural experiments. Long leases can be resold; leaseholders can also pay to extend them, often by 90 years or longer. Extensions commonly occur with 60–90 years remaining on the initial lease.</p>
+      <p>We compare the change in the market value of properties whose leases are extended with that of comparable properties whose leases are not extended. The price gain from adding distant years of housing services identifies the expected long-run yield.</p>
+      <p>See Bäcker-Peral, Hazell and Mian, <a href="https://www.jhazell.co.uk/website/UK_Duration.pdf">Dynamics of the Long-Term Housing Yield: Evidence from Natural Experiments</a> for the data and estimation methodology.</p>
+      <p class="small-note">Contains HM Land Registry data © Crown copyright and database right 2021. This data is licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+    </section>
+    <section class="section" aria-labelledby="news-title">
+      <h2 id="news-title">The long-term housing yield in the news:</h2>
+      <ul class="news-list">
+        <li><a href="https://www.nber.org/digest/202403/estimates-long-term-yields-uk-housing-markets">NBER Digest</a> (Mar. 2024): Estimates of Long-Term Yields from UK Housing Markets.</li>
+        <li><a href="https://www.ft.com/content/3c206a67-cd31-4828-94ba-549410d066e4">Financial Times</a> (Nov. 2023): Why people can't agree on where interest rates are going.</li>
+        <li><a href="https://www.centralbanking.com/central-banks/economics/macroeconomics/7959952/paper-offers-new-method-for-measuring-natural-rate">Central Banking</a> (Oct. 2023): Paper offers new method for measuring natural rate.</li>
+        <li><a href="https://www.nber.org/papers/w31760">NBER Working Paper</a> (Oct. 2023): Dynamics of the Long Term Housing Yield: Evidence from Natural Experiments.</li>
+      </ul>
+    </section>
+    <section class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact:</h2>
+      <p>Bäcker-Peral: <a href="mailto:veronicabp@princeton.edu">veronicabp@princeton.edu</a>; Hazell: <a href="mailto:j.hazell@lse.ac.uk">j.hazell@lse.ac.uk</a>; Mian: <a href="mailto:atif@princeton.edu">atif@princeton.edu</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">Latest observation: October 2026</footer>
+</body>
+</html>
