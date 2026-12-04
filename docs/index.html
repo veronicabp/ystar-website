@@ -17,10 +17,23 @@
     <section class="section intro" aria-labelledby="definition-title">
       <h2 id="definition-title">What is the long term housing yield?</h2>
       <p>The long-term housing yield, <i>y</i><sup>*</sup>, measures the rent-to-price ratio that markets expect to prevail in the distant future, after shorter-run economic shocks have dissipated.</p>
-      <div class="equation" role="math" aria-label="y star at time t equals the limit as u approaches infinity of the expectation at time t of rents over prices at time t plus u">
-        <i>y</i><sub>t</sub><sup>*</sup> = <span class="limit">lim<small><i>u</i> → ∞</small></span>
-        <i>E</i><sub>t</sub><span class="bracket">[</span><span class="fraction"><span><i>R</i><sub>t+u</sub></span><span><i>P</i><sub>t+u</sub></span></span><span class="bracket">]</span>
-      </div>
+      <math class="equation" display="block" aria-label="y star at time t equals the limit as u approaches infinity of the expectation at time t of rents over prices at time t plus u">
+        <msubsup><mi>y</mi><mi>t</mi><mo>∗</mo></msubsup>
+        <mo>=</mo>
+        <munder>
+          <mo>lim</mo>
+          <mrow><mi>u</mi><mo>→</mo><mi>∞</mi></mrow>
+        </munder>
+        <msub><mi>E</mi><mi>t</mi></msub>
+        <mrow>
+          <mo stretchy="true">[</mo>
+          <mfrac>
+            <msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mi>u</mi></mrow></msub>
+            <msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mi>u</mi></mrow></msub>
+          </mfrac>
+          <mo stretchy="true">]</mo>
+        </mrow>
+      </math>
       <p>It reflects expectations about long-run safe returns, housing risk premia and rental growth.</p>
     </section>
     <section class="section" aria-labelledby="estimates-title">
@@ -69,7 +82,7 @@
     </section>
     <section class="section contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact:</h2>
-      <p>Bäcker-Peral: <a href="mailto:veronicabp@princeton.edu">veronicabp@princeton.edu</a>; Hazell: <a href="mailto:j.hazell@lse.ac.uk">j.hazell@lse.ac.uk</a>; Mian: <a href="mailto:atif@princeton.edu">atif@princeton.edu</a>.</p>
+      <p>Bäcker-Peral: <a href="mailto:vbperal@mit.edu">vbperal@mit.edu</a>; Hazell: <a href="mailto:j.hazell@lse.ac.uk">j.hazell@lse.ac.uk</a>; Mian: <a href="mailto:atif@princeton.edu">atif@princeton.edu</a>.</p>
     </section>
   </main>
   <footer class="site-footer">Latest observation: October 2026</footer>
